@@ -22,3 +22,11 @@ Node.js 20.9 以上が必要です。
 - 前回の入力と表示設定は、ブラウザに保存されます。
 
 字形は Noto Serif JP、Shippori Mincho、Noto Sans JP、Zen Maru Gothic です。
+
+## GitHub Pages
+
+`main` へ push すると、GitHub Actions が静的ファイルを書き出して GitHub Pages に載せます。公開先は次の形です。
+
+`https://<GitHubのユーザー名>.github.io/jumbo-text/`
+
+初回だけ、GitHub のリポジトリで **Settings** → **Pages** → **Build and deployment** → **Source** を **GitHub Actions** にします。無料プランでは、非公開リポジトリの Pages は使えません。公開するならリポジトリを Public にします。
