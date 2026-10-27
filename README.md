@@ -29,4 +29,4 @@ Node.js 20.9 以上が必要です。
 
 `https://<GitHubのユーザー名>.github.io/jumbo-text/`
 
-初回だけ、GitHub のリポジトリで **Settings** → **Pages** → **Build and deployment** → **Source** を **GitHub Actions** にします。無料プランでは、非公開リポジトリの Pages は使えません。公開するならリポジトリを Public にします。
+初回だけ、GitHub のリポジトリで **Settings** → **Pages** → **Build and deployment** → **Source** を **GitHub Actions** にします。GitHub Pro では、リポジトリが非公開のままでも Pages を使えます。無料プランのときだけ、リポジトリを Public にする必要があります。
